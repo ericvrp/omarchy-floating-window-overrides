@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "ericvrp.floating-window-overrides",
+  "name": "Floating Window Overrides",
+  "version": "1.0.0",
+  "author": "Eric van Riet Paap",
+  "description": "Overrides selected Omarchy floating-window rules",
+  "license": "MIT",
+  "kinds": ["service"],
+  "entryPoints": {
+    "service": "Service.qml"
+  }
+}
