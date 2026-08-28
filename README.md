@@ -8,6 +8,19 @@ window rules so utility and application windows open tiled instead.
 > use [Quickshell](https://quickshell.org/). It requires the Hyprland Lua
 > configuration interface used by current Quattro releases.
 
+## Why
+
+Omarchy intentionally opens utilities such as the update terminal, About, and
+`btop` as floating windows. That is useful for a popup-oriented workflow, but
+floating windows are intentionally ignored by the one-app-per-workspace logic.
+They can therefore remain on the current workspace instead of joining the
+normal tiled-window flow.
+
+This plugin opts selected utilities and applications into tiling while leaving
+Omarchy's defaults untouched. It is especially useful in combination with the
+[`ericvrp.one-app-per-workspace`](https://github.com/ericvrp/omarchy-one-app-per-workspace)
+plugin, so those windows can be moved to their own empty workspaces as well.
+
 ## Behavior
 
 - Tiles Omarchy's presentation terminal used by `omarchy update` and similar
