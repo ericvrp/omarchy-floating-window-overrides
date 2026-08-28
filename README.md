@@ -38,6 +38,15 @@ The plugin replaces the app-specific rules previously kept in
 `~/.config/hypr/hyprland.lua`. It does not change the separate global opacity
 override in that file.
 
+## Screenshots
+
+The same `btop` window can be shown in its normal tiled state or toggled to a
+centered floating window:
+
+| Floating mode | Tiling mode |
+| --- | --- |
+| ![btop floating window](screenshots/btop-floating.png) | ![btop tiled window](screenshots/btop-tiled.png) |
+
 ## Install
 
 ```bash
